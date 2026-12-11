@@ -1,0 +1,4 @@
+# Optional extras. The app works without them; run.bat / run.sh try to install them and continue if they fail.
+langgraph>=0.2          # runs the assistant's Stage 2 graph on LangGraph (otherwise a built-in runner is used)
+# spaCy NER as an extra PII-masking layer (large download, install manually if wanted):
+#   pip install spacy && python -m spacy download en_core_web_sm

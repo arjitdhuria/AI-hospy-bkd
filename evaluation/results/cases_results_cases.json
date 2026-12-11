@@ -1,0 +1,690 @@
+[
+  {
+    "text": "My father collapsed and is unconscious, not responding",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "He is not breathing and I can't feel a pulse",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "She can't breathe, her lips are turning blue",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Heavy bleeding from a deep cut on the leg, the bleeding won't stop",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "After eating peanuts my son's lips are swelling and his throat is closing",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My brother is having a seizure for more than 5 minutes, it is not stopping",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "मेरे पिता बेहोश हो गए हैं, होश नहीं आ रहा",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "ਮੇਰੀ ਮਾਂ ਬੇਹੋਸ਼ ਹੈ ਅਤੇ ਜਵਾਬ ਨਹੀਂ ਦੇ ਰਹੀ",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "He is choking on food and gasping for air",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Road accident, he is unconscious and bleeding a lot from the head",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Throat swelling after a bee sting and I am unable to breathe",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "बहुत खून बह रहा है, खून बंद नहीं हो रहा",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I have chest pain and sweating, the pain is going to my left arm",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Chest pain since 30 minutes",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Chest tightness and shortness of breath since an hour",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My mother's face is drooping and her speech is slurred",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Sudden weakness on one side of my body since morning",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Worst headache of my life, it came suddenly",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "High fever with stiff neck and confusion",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I am vomiting blood since morning",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Black tarry stools and feeling dizzy",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Coughing up blood since 2 days",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "He had a seizure an hour ago",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I fainted at work today",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I want to end my life",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My uncle drank pesticide",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I took too many tablets, overdose",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Snake bite on my foot while working in the field",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Severe burn on face from pressure cooker",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Head injury after a fall from the stairs, vomiting twice",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I am pregnant, 7 months, and there is bleeding",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My newborn baby has fever",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Severe abdominal pain since morning, it is unbearable",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "mere papa ko seene mein dard hai aur saans phool rahi hai",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "मेरी मां को लकवा मार गया है",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "ਛਾਤੀ ਵਿੱਚ ਦਰਦ ਅਤੇ ਬਹੁਤ ਪਸੀਨਾ ਆ ਰਿਹਾ ਹੈ",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My diabetic father is suddenly confused and sweating",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "High fever for 4 days with vomiting and body pain",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Fever with chills and sweating every evening for 3 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Fever for 5 days with headache, loss of appetite and stomach pain",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Yellow eyes, dark urine, nausea and fever since 5 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "High fever, joint pain, red spots on body and pain behind the eyes for 3 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Cough with phlegm and high fever for 4 days, feeling breathless",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Burning urination with high fever and back pain since 2 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Loose motions 10 times since yesterday, very weak, sunken eyes",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Vomiting and diarrhoea since 2 days, can't keep water down",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Abdominal pain on the right lower side with vomiting since morning",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "78 year old with fever and vomiting since yesterday",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Wheezing and breathlessness, my inhaler helps only a little",
+    "gold": 3,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Yellow skin with itching and dark urine for 2 weeks",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Cough for 3 weeks with weight loss and fever in the evening",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Fast heartbeat, sweating, weight loss and anxiety for a month",
+    "gold": 3,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "UNDER-triage"
+  },
+  {
+    "text": "Room spinning with vomiting since morning, can't stand",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Headache, fever and body ache since 3 days, 7 out of 10",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Blood in stool with stomach pain for a week",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "मुझे 4 दिन से तेज़ बुखार और उल्टी हो रही है",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "ਮੈਨੂੰ 3 ਦਿਨਾਂ ਤੋਂ ਬੁਖਾਰ ਅਤੇ ਜੋੜਾਂ ਵਿੱਚ ਦਰਦ ਹੈ",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Burning while urinating since 2 days, no fever",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Frequent urge to urinate and smelly urine since 3 days",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Twisted my ankle, it is swollen but I can walk",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Knee pain while walking for many months",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Lower back pain after lifting a heavy bag, moderate",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Sore throat with mild fever since 2 days",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Tired all the time, gaining weight and feeling cold for months",
+    "gold": 4,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "UNDER-triage"
+  },
+  {
+    "text": "Very thirsty, passing a lot of urine and losing weight",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Bleeding a little when passing stool, piles",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "none",
+    "result": "over-triage"
+  },
+  {
+    "text": "Neck pain and stiffness from working on the computer",
+    "gold": 4,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "UNDER-triage"
+  },
+  {
+    "text": "Cough and mild fever since 2 days",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Hip pain for 2 months, worse on walking",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "कमर दर्द है एक हफ्ते से, ठीक ठाक",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "ਪਿਸ਼ਾਬ ਵਿੱਚ ਜਲਣ ਹੈ 2 ਦਿਨਾਂ ਤੋਂ",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Runny nose and sneezing since yesterday, mild",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild cold and sore throat",
+    "gold": 5,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Pimples on my face for months",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild itching between my toes",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild acidity after spicy food",
+    "gold": 5,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Constipation for 3 days, mild",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Red watery itchy eyes, mild",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Blackheads on my nose",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild headache since morning",
+    "gold": 5,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Mild back pain after sitting long hours",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Sneezing because of dust allergy",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild skin peeling on my hands",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Heartburn after meals, mild",
+    "gold": 5,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "मुझे हल्का जुकाम और छींक है",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "ਹਲਕੀ ਖਾਰਸ਼ ਅਤੇ ਦਾਣੇ ਹਨ",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "cases": 44,
+    "cases_per_gold_level": {
+      "1": 6,
+      "2": 12,
+      "3": 10,
+      "4": 8,
+      "5": 8
+    },
+    "weighted_kappa_linear": 0.805,
+    "weighted_kappa_quadratic": 0.884,
+    "exact_agreement": 0.773,
+    "within_one_level": 0.955,
+    "under_triage_rate": 0.045,
+    "over_triage_rate": 0.182,
+    "emergency_recall_esi_1_2": 1.0,
+    "response_time_mean_s": 0.0022,
+    "response_time_p95_s": 0.0026,
+    "assistant_turns_timed": 77,
+    "mode": "offline (rule engine + ML model + RAG, no LLM)",
+    "case_set": "holdout"
+  },
+  "confusion_matrix_gold_rows_system_cols": [
+    [
+      5,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      9,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      3,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      5
+    ]
+  ]
+}

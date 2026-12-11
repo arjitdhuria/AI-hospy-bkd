@@ -1,0 +1,354 @@
+[
+  {
+    "text": "My grandfather is not responding and his breathing has stopped",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Gasping for breath after an asthma attack, can't speak",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My wife cut her hand badly, a lot of blood is coming out",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Her tongue is swelling after taking an injection",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "ਉਹ ਸਾਹ ਨਹੀਂ ਲੈ ਰਿਹਾ",
+    "gold": 1,
+    "system": 1,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "बच्चे को दौरा पड़ा है और रुक नहीं रहा",
+    "gold": 1,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "UNDER-triage"
+  },
+  {
+    "text": "Pressure in my chest and pain in my jaw since 20 minutes",
+    "gold": 2,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "UNDER-triage"
+  },
+  {
+    "text": "Can't move my right arm and my speech is slurred",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Sudden severe headache like never before",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My son was in a road accident and hit his head",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Blood in vomit this morning",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "My daughter swallowed rat poison",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "I feel suicidal",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "She collapsed in the kitchen and is now awake",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Pregnant and severe pain in the stomach",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "सीने में दर्द और पसीना आ रहा है",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Fever with confusion in my old mother",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "Bitten by a snake near the river",
+    "gold": 2,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "correct"
+  },
+  {
+    "text": "High fever and vomiting since 3 days, very weak",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Fever, chills and severe body ache since 4 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Jaundice with fever and loss of appetite for a week",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Diarrhoea many times since morning, feeling dehydrated",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Burning urination, back pain and high fever",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Cough with high fever and breathlessness for 5 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Severe stomach pain with vomiting for 2 days",
+    "gold": 3,
+    "system": 2,
+    "emergency": true,
+    "decided_by": "rule_engine",
+    "result": "over-triage"
+  },
+  {
+    "text": "Red spots on body with high fever and joint pain",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "ਤੇਜ਼ ਬੁਖਾਰ ਅਤੇ ਉਲਟੀ 3 ਦਿਨਾਂ ਤੋਂ",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Blood in stool and weakness for 4 days",
+    "gold": 3,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Pain while urinating since yesterday, no fever",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Swollen painful knee after playing football",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Back pain for 2 weeks, moderate",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Throat pain and mild fever since yesterday",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Feeling tired and weak for 2 months",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Itchy red rash spreading on the arm for 10 days",
+    "gold": 4,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "UNDER-triage"
+  },
+  {
+    "text": "घुटनों में दर्द है चलने में",
+    "gold": 4,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Ear pain and blocked ear since 3 days",
+    "gold": 4,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Sneezing and runny nose, mild",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Small pimples on forehead",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild gas and indigestion after dinner",
+    "gold": 5,
+    "system": 4,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Slight itching on scalp",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Mild cough since yesterday",
+    "gold": 5,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "हल्की खांसी है",
+    "gold": 5,
+    "system": 3,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "over-triage"
+  },
+  {
+    "text": "Mild constipation",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  },
+  {
+    "text": "Watery eyes in the morning, mild",
+    "gold": 5,
+    "system": 5,
+    "emergency": false,
+    "decided_by": "esi_classification",
+    "result": "correct"
+  }
+]

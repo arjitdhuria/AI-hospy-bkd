@@ -1,0 +1,63 @@
+{
+  "version": "v1",
+  "trained_at": "2026-10-09T06:42:06+00:00",
+  "algorithm": "bernoulli_naive_bayes",
+  "task": "Multi-class disease prediction from binary symptom indicators; disease is then mapped to a department and an urgency hint.",
+  "dataset": {
+    "name": "Disease Prediction Using Machine Learning (41 diseases, 132 symptoms)",
+    "source": "github.com/itachi9604/healthcare-chatbot (Data/Training.csv), originally published on Kaggle",
+    "raw_rows": 4920,
+    "duplicate_rows_removed": 4616,
+    "unique_cases": 304,
+    "train_cases": 228,
+    "test_cases": 76,
+    "diseases": 41,
+    "symptoms": 131,
+    "sha256": "c39a8b08c45149e4568d727fa66f641c877ced6265079852f8217128b2a51e6e"
+  },
+  "preprocessing": [
+    "Fixed malformed column names and merged the duplicated 'fluid_overload' column",
+    "Normalised disease names (spelling, whitespace)",
+    "Removed exact duplicate rows before splitting to prevent train/test leakage",
+    "Stratified 75/25 split of unique cases",
+    "Symptom-dropout augmentation of the training split (15 copies keeping 30-100% of symptoms)"
+  ],
+  "model_comparison": {
+    "logistic_regression": {
+      "cv_partial_macro_f1_mean": 0.9481,
+      "cv_partial_macro_f1_std": 0.0311
+    },
+    "random_forest": {
+      "cv_partial_macro_f1_mean": 0.9436,
+      "cv_partial_macro_f1_std": 0.0248
+    },
+    "bernoulli_naive_bayes": {
+      "cv_partial_macro_f1_mean": 0.9606,
+      "cv_partial_macro_f1_std": 0.0302
+    }
+  },
+  "metrics": {
+    "full_symptoms": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "cases": 76
+    },
+    "partial_symptoms": {
+      "accuracy": 0.9763,
+      "macro_f1": 0.9756,
+      "top3_accuracy": 1.0,
+      "cases": 760
+    }
+  },
+  "evaluation_note": "Partial-symptom evaluation keeps 40-70% of each held-out case's symptoms (10 random variants per case) to mimic incomplete patient reports.",
+  "limitations": [
+    "Small public dataset with only a few unique symptom patterns per disease; real patients are more varied.",
+    "Department and urgency mapping (data/disease_meta.csv) is a project heuristic, not clinically validated ESI triage.",
+    "Not a diagnostic device: output is decision support / early warning only."
+  ],
+  "environment": {
+    "python": "3.13.16",
+    "scikit_learn": "1.9.1"
+  },
+  "training_seconds": 15.76
+}

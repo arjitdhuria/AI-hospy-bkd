@@ -1,0 +1,42 @@
+disease,department_code,urgency_level
+Fungal infection,DERM,5
+Allergy,GENMED,5
+GERD,GASTRO,4
+Chronic cholestasis,GASTRO,3
+Drug Reaction,GENMED,3
+Peptic ulcer disease,GASTRO,4
+AIDS,INFECT,4
+Diabetes,ENDO,4
+Gastroenteritis,GASTRO,4
+Bronchial Asthma,PULMO,3
+Hypertension,CARDIO,4
+Migraine,NEURO,4
+Cervical spondylosis,ORTHO,5
+Paralysis (brain hemorrhage),NEURO,1
+Jaundice,GASTRO,3
+Malaria,INFECT,3
+Chicken pox,GENMED,4
+Dengue,INFECT,3
+Typhoid,INFECT,3
+Hepatitis A,GASTRO,3
+Hepatitis B,GASTRO,3
+Hepatitis C,GASTRO,3
+Hepatitis D,GASTRO,3
+Hepatitis E,GASTRO,3
+Alcoholic hepatitis,GASTRO,3
+Tuberculosis,PULMO,3
+Common Cold,GENMED,5
+Pneumonia,PULMO,3
+Haemorrhoids (piles),SURG,5
+Heart attack,CARDIO,1
+Varicose veins,SURG,5
+Hypothyroidism,ENDO,5
+Hyperthyroidism,ENDO,4
+Hypoglycemia,ENDO,2
+Osteoarthritis,ORTHO,5
+Arthritis,ORTHO,5
+Paroxysmal Positional Vertigo (BPPV),ENT,4
+Acne,DERM,5
+Urinary tract infection,URO,4
+Psoriasis,DERM,5
+Impetigo,DERM,5

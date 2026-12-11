@@ -1,0 +1,834 @@
+{
+  "_about": "Project-curated plain-language summaries for the 41 conditions in the training dataset. Written by the project team from general medical references (e.g. MedlinePlus, WHO fact sheets, NHS). Medicines are listed as classes only, without doses: a doctor must prescribe. Review with a qualified clinician before any real-world use.",
+  "diseases": {
+    "Fungal infection": {
+      "aka": [
+        "ringworm",
+        "tinea",
+        "fungal rash",
+        "daad",
+        "दाद",
+        "ਦਾਦ"
+      ],
+      "causes": "Fungi such as dermatophytes or Candida grow on warm, moist skin. Spread by contact, shared towels, tight or damp clothing, and is more common with diabetes or low immunity.",
+      "treatment": "Usually treated with antifungal creams for 2-4 weeks; widespread or nail infections may need antifungal tablets.",
+      "medicines": [
+        "Topical antifungals (e.g. clotrimazole, terbinafine creams)",
+        "Oral antifungals for extensive infection (doctor-prescribed)"
+      ],
+      "self_care": [
+        "Keep the area clean and dry",
+        "Do not share towels or clothes",
+        "Wear loose cotton clothing",
+        "Continue cream for the full course even after the rash fades"
+      ],
+      "see_doctor": "If the rash spreads, does not improve in 2 weeks, involves nails or scalp, or you have diabetes."
+    },
+    "Allergy": {
+      "aka": [
+        "allergic reaction",
+        "hay fever",
+        "allergic rhinitis",
+        "एलर्जी",
+        "ਐਲਰਜੀ"
+      ],
+      "causes": "The immune system over-reacts to harmless substances such as pollen, dust mites, pet dander, foods or insect stings.",
+      "treatment": "Avoiding the trigger is the main step; antihistamines relieve sneezing, itching and rash. Severe reactions (anaphylaxis) need emergency adrenaline.",
+      "medicines": [
+        "Antihistamines (e.g. cetirizine, loratadine)",
+        "Steroid nasal sprays for nasal allergy",
+        "Adrenaline auto-injector for people with severe allergy (prescribed)"
+      ],
+      "self_care": [
+        "Identify and avoid triggers",
+        "Keep windows closed on high-pollen days",
+        "Wash bedding weekly in hot water"
+      ],
+      "see_doctor": "Go to emergency immediately if there is swelling of the lips or tongue, difficulty breathing or fainting."
+    },
+    "GERD": {
+      "aka": [
+        "acid reflux",
+        "acidity",
+        "heartburn",
+        "gastro-oesophageal reflux",
+        "एसिडिटी",
+        "ਤੇਜ਼ਾਬ"
+      ],
+      "causes": "Stomach acid flows back into the food pipe because the valve at its lower end is weak. Worsened by large or spicy meals, lying down after eating, obesity, smoking and alcohol.",
+      "treatment": "Lifestyle changes plus acid-reducing medicines; most people improve within weeks.",
+      "medicines": [
+        "Antacids for quick relief",
+        "H2 blockers (e.g. famotidine)",
+        "Proton pump inhibitors (e.g. omeprazole, pantoprazole)"
+      ],
+      "self_care": [
+        "Eat smaller meals",
+        "Avoid lying down for 2-3 hours after eating",
+        "Raise the head end of the bed",
+        "Limit spicy, fried food, tea, coffee and alcohol"
+      ],
+      "see_doctor": "If you have difficulty swallowing, vomiting blood, black stools, weight loss, or chest pain (rule out heart problems first)."
+    },
+    "Chronic cholestasis": {
+      "aka": [
+        "cholestasis",
+        "bile flow blockage"
+      ],
+      "causes": "Reduced or blocked flow of bile from the liver, due to liver disease, gallstones, certain medicines, or pregnancy.",
+      "treatment": "Treat the underlying cause (e.g. remove a stone, stop a causative drug); medicines can improve bile flow and itching.",
+      "medicines": [
+        "Bile-acid medicines such as ursodeoxycholic acid (prescribed)",
+        "Medicines for itching (e.g. cholestyramine, prescribed)",
+        "Fat-soluble vitamin supplements if deficient"
+      ],
+      "self_care": [
+        "Avoid alcohol",
+        "Eat a low-fat balanced diet",
+        "Do not take new medicines or herbal products without advice"
+      ],
+      "see_doctor": "Needs evaluation by a liver specialist with blood tests and an ultrasound."
+    },
+    "Drug Reaction": {
+      "aka": [
+        "adverse drug reaction",
+        "medicine allergy",
+        "drug allergy"
+      ],
+      "causes": "An unwanted reaction to a medicine, from mild rash to severe allergy. Can happen with a first dose or after long use, or from combining medicines.",
+      "treatment": "Stop the suspected medicine only on a doctor's advice; antihistamines or steroids treat the reaction. Severe skin peeling or breathing trouble is an emergency.",
+      "medicines": [
+        "Antihistamines for rash and itching",
+        "Corticosteroids for more severe reactions (prescribed)"
+      ],
+      "self_care": [
+        "Keep a written list of medicines that caused reactions",
+        "Tell every doctor and pharmacist about the reaction"
+      ],
+      "see_doctor": "Emergency if there is swelling of the face, breathing difficulty, blistering or peeling skin, or high fever with rash."
+    },
+    "Peptic ulcer disease": {
+      "aka": [
+        "stomach ulcer",
+        "gastric ulcer",
+        "duodenal ulcer",
+        "ulcer",
+        "अल्सर"
+      ],
+      "causes": "Sores in the stomach or duodenum lining, most often from Helicobacter pylori infection or regular use of painkillers like ibuprofen or aspirin.",
+      "treatment": "Acid-suppressing medicines for several weeks; if H. pylori is found, a combination of antibiotics is given.",
+      "medicines": [
+        "Proton pump inhibitors (e.g. omeprazole)",
+        "H. pylori eradication therapy: two antibiotics plus a PPI (prescribed)"
+      ],
+      "self_care": [
+        "Avoid NSAID painkillers unless advised",
+        "Stop smoking and limit alcohol",
+        "Eat regular meals"
+      ],
+      "see_doctor": "Emergency if you vomit blood, pass black tarry stools, or have sudden severe abdominal pain."
+    },
+    "AIDS": {
+      "aka": [
+        "HIV",
+        "HIV infection",
+        "एड्स"
+      ],
+      "causes": "Caused by the human immunodeficiency virus (HIV), spread through unprotected sex, shared needles, infected blood, or from mother to child. AIDS is the advanced stage of untreated HIV.",
+      "treatment": "Lifelong antiretroviral therapy (ART) controls the virus, lets people live a near-normal life span and prevents transmission. ART is free at government ART centres in India.",
+      "medicines": [
+        "Antiretroviral therapy (combination of 3 drugs, prescribed)",
+        "Preventive antibiotics for infections when immunity is low"
+      ],
+      "self_care": [
+        "Take ART every day without missing doses",
+        "Use condoms",
+        "Never share needles",
+        "Get regular viral-load tests"
+      ],
+      "see_doctor": "Anyone with possible exposure should get an HIV test; post-exposure medicine works best within 72 hours."
+    },
+    "Diabetes": {
+      "aka": [
+        "diabetes mellitus",
+        "high blood sugar",
+        "madhumeh",
+        "मधुमेह",
+        "शुगर",
+        "ਸ਼ੂਗਰ"
+      ],
+      "causes": "The body does not make enough insulin or cannot use it well. Type 2 is linked to genes, excess weight, inactivity and unhealthy diet; type 1 is autoimmune.",
+      "treatment": "Diet, exercise and weight control, with tablets or insulin to keep blood sugar in target. Regular eye, kidney and foot checks prevent complications.",
+      "medicines": [
+        "Metformin (first-line tablet for type 2)",
+        "Other tablets such as sulfonylureas, DPP-4 or SGLT2 inhibitors",
+        "Insulin (type 1 and some type 2)"
+      ],
+      "self_care": [
+        "Check blood sugar as advised",
+        "Limit sugar, sweets and refined flour",
+        "Walk 30 minutes most days",
+        "Check feet daily for cuts or sores"
+      ],
+      "see_doctor": "Urgent care for very high sugar with vomiting, drowsiness or deep breathing, or very low sugar with confusion."
+    },
+    "Gastroenteritis": {
+      "aka": [
+        "stomach flu",
+        "loose motions",
+        "diarrhoea and vomiting",
+        "food poisoning",
+        "दस्त",
+        "ਦਸਤ"
+      ],
+      "causes": "Infection of the stomach and intestines by viruses (e.g. rotavirus, norovirus), bacteria or parasites, usually from contaminated food or water.",
+      "treatment": "Most cases settle in a few days. The key treatment is replacing lost fluid and salts with oral rehydration solution (ORS).",
+      "medicines": [
+        "Oral rehydration solution (ORS)",
+        "Zinc tablets for children with diarrhoea",
+        "Antibiotics only if a doctor suspects bacterial infection"
+      ],
+      "self_care": [
+        "Sip ORS frequently",
+        "Eat light food like rice, khichdi, banana",
+        "Wash hands with soap",
+        "Drink boiled or filtered water"
+      ],
+      "see_doctor": "If there is blood in stool, high fever, signs of dehydration (very little urine, sunken eyes, drowsiness), or symptoms beyond 3 days."
+    },
+    "Bronchial Asthma": {
+      "aka": [
+        "asthma",
+        "wheezing",
+        "दमा",
+        "अस्थमा",
+        "ਦਮਾ"
+      ],
+      "causes": "Long-term inflammation of the airways makes them narrow when exposed to triggers such as dust, smoke, pollen, cold air, infections or exercise.",
+      "treatment": "Inhalers are the mainstay: a reliever for attacks and a preventer to control inflammation. A written asthma action plan helps.",
+      "medicines": [
+        "Reliever inhalers (e.g. salbutamol)",
+        "Preventer inhalers with inhaled corticosteroids (e.g. budesonide)",
+        "Combination inhalers (prescribed)"
+      ],
+      "self_care": [
+        "Use the inhaler with a spacer correctly",
+        "Avoid smoke and dust",
+        "Keep the reliever inhaler with you"
+      ],
+      "see_doctor": "Emergency if breathing is very hard, lips turn blue, speaking is difficult, or the reliever inhaler does not help."
+    },
+    "Hypertension": {
+      "aka": [
+        "high blood pressure",
+        "high BP",
+        "उच्च रक्तचाप",
+        "ਹਾਈ ਬੀਪੀ"
+      ],
+      "causes": "Blood pressure stays above normal, linked to genes, age, excess salt, obesity, inactivity, stress, alcohol and kidney disease. Often has no symptoms.",
+      "treatment": "Lifestyle change and, when needed, daily medicines to keep BP below the target set by the doctor.",
+      "medicines": [
+        "ACE inhibitors or ARBs (e.g. telmisartan)",
+        "Calcium channel blockers (e.g. amlodipine)",
+        "Diuretics (e.g. chlorthalidone)"
+      ],
+      "self_care": [
+        "Reduce salt and pickles",
+        "Exercise regularly",
+        "Check BP at home",
+        "Do not stop medicines on your own"
+      ],
+      "see_doctor": "Emergency if BP is very high with chest pain, severe headache, confusion, weakness or vision loss."
+    },
+    "Migraine": {
+      "aka": [
+        "migraine headache",
+        "माइग्रेन",
+        "आधासीसी"
+      ],
+      "causes": "A brain-related headache disorder, often triggered by stress, missed meals, poor sleep, bright light, hormonal changes or certain foods.",
+      "treatment": "Pain relievers or migraine-specific medicines early in an attack; preventive medicines if attacks are frequent.",
+      "medicines": [
+        "Simple painkillers (e.g. paracetamol, ibuprofen)",
+        "Triptans for moderate-severe attacks (prescribed)",
+        "Preventive medicines such as propranolol or amitriptyline (prescribed)"
+      ],
+      "self_care": [
+        "Rest in a dark, quiet room",
+        "Keep regular sleep and meal times",
+        "Keep a headache diary to find triggers"
+      ],
+      "see_doctor": "Emergency for a sudden 'worst ever' headache, headache with fever and stiff neck, weakness, or confusion."
+    },
+    "Cervical spondylosis": {
+      "aka": [
+        "neck arthritis",
+        "cervical",
+        "सर्वाइकल"
+      ],
+      "causes": "Age-related wear of the discs and joints in the neck, worsened by poor posture and long hours looking down at screens.",
+      "treatment": "Physiotherapy, posture correction and pain relief; surgery is rarely needed.",
+      "medicines": [
+        "Painkillers (e.g. paracetamol) or NSAIDs for short periods",
+        "Muscle relaxants (prescribed)"
+      ],
+      "self_care": [
+        "Do neck exercises shown by a physiotherapist",
+        "Keep screens at eye level",
+        "Use a firm, low pillow"
+      ],
+      "see_doctor": "If there is numbness or weakness in the arms, trouble walking, or loss of bladder control."
+    },
+    "Paralysis (brain hemorrhage)": {
+      "aka": [
+        "stroke",
+        "brain hemorrhage",
+        "brain haemorrhage",
+        "paralysis",
+        "लकवा",
+        "ਅਧਰੰਗ"
+      ],
+      "causes": "Bleeding into the brain (often from uncontrolled high blood pressure) or a blocked brain artery cuts blood supply to brain tissue.",
+      "treatment": "A medical emergency. Hospital care within the first hours (the 'golden hour') can limit damage; treatment depends on whether it is bleeding or a clot, seen on a CT scan.",
+      "medicines": [
+        "Clot-dissolving medicine only for clot strokes and only in hospital",
+        "Blood-pressure control in hospital",
+        "Rehabilitation therapy afterwards"
+      ],
+      "self_care": [
+        "Remember BE-FAST: Balance, Eyes, Face drooping, Arm weakness, Speech difficulty, Time to call 108/112",
+        "Do not give food or water to a person with stroke signs"
+      ],
+      "see_doctor": "Call 108/112 immediately for sudden face droop, arm or leg weakness, or slurred speech."
+    },
+    "Jaundice": {
+      "aka": [
+        "peeliya",
+        "पीलिया",
+        "ਪੀਲੀਆ"
+      ],
+      "causes": "Yellowing of skin and eyes from excess bilirubin, caused by liver infection (hepatitis), blocked bile ducts, gallstones, alcohol or breakdown of red blood cells.",
+      "treatment": "Treatment depends on the cause found by blood tests and ultrasound; viral jaundice often settles with rest and fluids.",
+      "medicines": [
+        "No single medicine; treatment targets the cause",
+        "Avoid unprescribed herbal or over-the-counter medicines that strain the liver"
+      ],
+      "self_care": [
+        "Rest and drink plenty of clean water",
+        "Eat light, home-cooked food",
+        "Avoid alcohol completely"
+      ],
+      "see_doctor": "Urgent care if there is confusion, drowsiness, bleeding, severe abdominal pain or very dark urine with high fever."
+    },
+    "Malaria": {
+      "aka": [
+        "malaria fever",
+        "मलेरिया",
+        "ਮਲੇਰੀਆ"
+      ],
+      "causes": "Plasmodium parasites spread by the bite of infected female Anopheles mosquitoes. P. falciparum can be life-threatening.",
+      "treatment": "Confirmed by a blood test (smear or rapid test), then treated with antimalarial medicines; severe malaria needs hospital treatment.",
+      "medicines": [
+        "Artemisinin-based combination therapy (ACT) for falciparum",
+        "Chloroquine plus primaquine for vivax (as per national guidelines)",
+        "Paracetamol for fever"
+      ],
+      "self_care": [
+        "Sleep under a mosquito net",
+        "Remove standing water around the house",
+        "Complete the full course of medicine"
+      ],
+      "see_doctor": "Get a blood test for any fever with chills in a malaria area. Emergency if confusion, fits, jaundice or very little urine."
+    },
+    "Chicken pox": {
+      "aka": [
+        "chickenpox",
+        "varicella",
+        "छोटी माता",
+        "ਮਾਤਾ"
+      ],
+      "causes": "Varicella-zoster virus, spread by coughs, sneezes and contact with blisters. Very contagious until all blisters crust over.",
+      "treatment": "Usually mild in children and managed at home; antiviral medicine may be given to adults, pregnant women or people with weak immunity.",
+      "medicines": [
+        "Paracetamol for fever (avoid aspirin in children)",
+        "Antihistamines or calamine lotion for itching",
+        "Antivirals such as acyclovir (prescribed)"
+      ],
+      "self_care": [
+        "Trim nails and avoid scratching",
+        "Stay home until all blisters crust",
+        "Drink plenty of fluids"
+      ],
+      "see_doctor": "If breathing is difficult, blisters become very red and painful, or the person is pregnant, a newborn, or has low immunity."
+    },
+    "Dengue": {
+      "aka": [
+        "dengue fever",
+        "breakbone fever",
+        "डेंगू",
+        "ਡੇਂਗੂ"
+      ],
+      "causes": "Dengue virus spread by Aedes mosquitoes that bite during the day and breed in clean stored water.",
+      "treatment": "No specific antiviral. Treatment is fluids, rest and paracetamol, with platelet and warning-sign monitoring. Severe dengue needs hospital care.",
+      "medicines": [
+        "Paracetamol for fever and pain",
+        "Do NOT take aspirin, ibuprofen or other NSAIDs (they increase bleeding risk)",
+        "IV fluids in hospital for severe cases"
+      ],
+      "self_care": [
+        "Drink plenty of fluids: water, ORS, coconut water",
+        "Rest",
+        "Empty coolers and containers weekly",
+        "Use mosquito repellent during the day"
+      ],
+      "see_doctor": "Emergency for severe abdominal pain, persistent vomiting, bleeding gums or nose, black stools, drowsiness, or cold clammy skin, especially as fever falls."
+    },
+    "Typhoid": {
+      "aka": [
+        "typhoid fever",
+        "enteric fever",
+        "मियादी बुखार",
+        "टाइफाइड",
+        "ਟਾਈਫਾਈਡ"
+      ],
+      "causes": "Salmonella Typhi bacteria from contaminated food or water. Causes a fever that rises over several days.",
+      "treatment": "Antibiotics chosen by a doctor, guided by blood culture; most improve within a week of correct treatment.",
+      "medicines": [
+        "Antibiotics such as azithromycin or ceftriaxone (prescribed, resistance is common)",
+        "Paracetamol for fever"
+      ],
+      "self_care": [
+        "Drink boiled or filtered water",
+        "Eat freshly cooked food",
+        "Wash hands before eating",
+        "Complete the antibiotic course"
+      ],
+      "see_doctor": "Urgent care for severe abdominal pain, blood in stool, confusion, or fever lasting more than 3 days."
+    },
+    "Hepatitis A": {
+      "aka": [
+        "hep A",
+        "viral hepatitis A"
+      ],
+      "causes": "Hepatitis A virus spread through contaminated food or water. Usually short-term and does not become chronic.",
+      "treatment": "Supportive care: rest, fluids and nutrition; the liver usually recovers within weeks. A vaccine prevents it.",
+      "medicines": [
+        "No specific antiviral",
+        "Avoid paracetamol overuse and alcohol; ask a doctor before any medicine"
+      ],
+      "self_care": [
+        "Rest",
+        "Drink clean water",
+        "Eat small, light meals",
+        "Wash hands to avoid spreading it"
+      ],
+      "see_doctor": "Urgent care if there is confusion, drowsiness, bleeding or persistent vomiting."
+    },
+    "Hepatitis B": {
+      "aka": [
+        "hep B",
+        "HBV"
+      ],
+      "causes": "Hepatitis B virus spread through blood, unprotected sex, shared needles or from mother to baby. Can become chronic and damage the liver.",
+      "treatment": "Acute infection is monitored; chronic infection may need long-term antiviral medicine and regular liver checks. A vaccine prevents it.",
+      "medicines": [
+        "Antivirals such as tenofovir or entecavir for chronic infection (prescribed)"
+      ],
+      "self_care": [
+        "Avoid alcohol",
+        "Do not share razors or toothbrushes",
+        "Get family members vaccinated"
+      ],
+      "see_doctor": "Needs liver specialist follow-up with blood tests."
+    },
+    "Hepatitis C": {
+      "aka": [
+        "hep C",
+        "HCV"
+      ],
+      "causes": "Hepatitis C virus spread mainly through blood: unsafe injections, transfusions or shared needles. Often silent for years.",
+      "treatment": "Curable in most people with 8-12 weeks of direct-acting antiviral tablets; free treatment is available under India's National Viral Hepatitis Control Programme.",
+      "medicines": [
+        "Direct-acting antivirals such as sofosbuvir combinations (prescribed)"
+      ],
+      "self_care": [
+        "Avoid alcohol",
+        "Never share needles or razors",
+        "Complete treatment and get the cure test"
+      ],
+      "see_doctor": "Anyone with past unsafe injections or transfusions should get tested."
+    },
+    "Hepatitis D": {
+      "aka": [
+        "hep D",
+        "delta hepatitis"
+      ],
+      "causes": "Hepatitis D virus, which only infects people who already have hepatitis B. Causes more severe liver disease.",
+      "treatment": "Managed by a liver specialist; hepatitis B vaccination prevents it.",
+      "medicines": [
+        "Specialist antiviral or interferon-based treatment (prescribed)"
+      ],
+      "self_care": [
+        "Avoid alcohol",
+        "Follow specialist monitoring"
+      ],
+      "see_doctor": "Needs liver specialist care."
+    },
+    "Hepatitis E": {
+      "aka": [
+        "hep E"
+      ],
+      "causes": "Hepatitis E virus from contaminated drinking water, common in monsoon outbreaks. Dangerous in pregnancy.",
+      "treatment": "Usually settles with rest and fluids; pregnant women need close hospital monitoring.",
+      "medicines": [
+        "No specific antiviral for most patients"
+      ],
+      "self_care": [
+        "Drink boiled or filtered water",
+        "Rest",
+        "Avoid alcohol"
+      ],
+      "see_doctor": "Pregnant women with jaundice should see a doctor urgently."
+    },
+    "Alcoholic hepatitis": {
+      "aka": [
+        "alcohol liver disease",
+        "liver damage from alcohol"
+      ],
+      "causes": "Liver inflammation from heavy, long-term alcohol use.",
+      "treatment": "Stopping alcohol completely is essential; nutrition support and, for severe cases, hospital treatment.",
+      "medicines": [
+        "Corticosteroids in selected severe cases (prescribed)",
+        "Vitamin supplements (thiamine)",
+        "Support to stop alcohol"
+      ],
+      "self_care": [
+        "Stop alcohol completely, with medical support for withdrawal",
+        "Eat a nutritious diet"
+      ],
+      "see_doctor": "Urgent care for confusion, vomiting blood, swollen abdomen or yellow eyes."
+    },
+    "Tuberculosis": {
+      "aka": [
+        "TB",
+        "tb",
+        "टीबी",
+        "क्षय रोग",
+        "ਟੀਬੀ"
+      ],
+      "causes": "Mycobacterium tuberculosis bacteria spread through the air when a person with lung TB coughs.",
+      "treatment": "Curable with at least 6 months of combined anti-TB medicines, available free under India's National TB Elimination Programme (Ni-kshay).",
+      "medicines": [
+        "First-line anti-TB drugs: isoniazid, rifampicin, pyrazinamide, ethambutol (prescribed)"
+      ],
+      "self_care": [
+        "Never miss a dose",
+        "Cover mouth when coughing",
+        "Eat a protein-rich diet",
+        "Keep rooms ventilated"
+      ],
+      "see_doctor": "Get a sputum test for cough lasting more than 2 weeks, especially with fever, night sweats or weight loss."
+    },
+    "Common Cold": {
+      "aka": [
+        "जुकाम",
+        "ਜ਼ੁਕਾਮ"
+      ],
+      "causes": "Viral infection of the nose and throat (often rhinovirus), spread by droplets and hands.",
+      "treatment": "Gets better on its own in 7-10 days. Medicines only ease symptoms; antibiotics do not help.",
+      "medicines": [
+        "Paracetamol for fever or aches",
+        "Saline nasal drops",
+        "Antihistamine or decongestant for short use"
+      ],
+      "self_care": [
+        "Rest and drink warm fluids",
+        "Steam inhalation",
+        "Gargle with warm salt water",
+        "Wash hands often"
+      ],
+      "see_doctor": "If fever lasts more than 3 days, breathing is difficult, or symptoms last beyond 10 days."
+    },
+    "Pneumonia": {
+      "aka": [
+        "lung infection",
+        "chest infection",
+        "निमोनिया",
+        "ਨਿਮੋਨੀਆ"
+      ],
+      "causes": "Infection of the lungs by bacteria, viruses or fungi. Higher risk in young children, elderly, smokers and people with weak immunity.",
+      "treatment": "Antibiotics for bacterial pneumonia; severe cases need hospital care with oxygen.",
+      "medicines": [
+        "Antibiotics such as amoxicillin or azithromycin (prescribed)",
+        "Paracetamol for fever",
+        "Oxygen in hospital when levels are low"
+      ],
+      "self_care": [
+        "Rest",
+        "Drink fluids",
+        "Complete the antibiotic course",
+        "Pneumococcal and flu vaccines help prevent it"
+      ],
+      "see_doctor": "Emergency if breathing is fast or difficult, lips are blue, or there is confusion."
+    },
+    "Haemorrhoids (piles)": {
+      "aka": [
+        "piles",
+        "hemorrhoids",
+        "बवासीर",
+        "ਬਵਾਸੀਰ"
+      ],
+      "causes": "Swollen veins in the anus and rectum, caused by straining due to constipation, low-fibre diet, pregnancy or long sitting.",
+      "treatment": "High-fibre diet and fluids for most; creams for relief; banding or surgery for persistent cases.",
+      "medicines": [
+        "Fibre supplements (e.g. isabgol/psyllium)",
+        "Stool softeners",
+        "Soothing creams (prescribed or pharmacist advice)"
+      ],
+      "self_care": [
+        "Eat fruit, vegetables and whole grains",
+        "Drink plenty of water",
+        "Do not strain",
+        "Warm sitz baths"
+      ],
+      "see_doctor": "If bleeding is heavy or there is a change in bowel habit, weight loss, or age over 40 (to rule out other causes)."
+    },
+    "Heart attack": {
+      "aka": [
+        "myocardial infarction",
+        "MI",
+        "cardiac arrest",
+        "हार्ट अटैक",
+        "दिल का दौरा",
+        "ਦਿਲ ਦਾ ਦੌਰਾ"
+      ],
+      "causes": "A blocked heart artery cuts off blood to part of the heart muscle. Risk factors: smoking, diabetes, high BP, high cholesterol, family history.",
+      "treatment": "A medical emergency. Hospital treatment within the first hour opens the artery with clot-busting medicine or angioplasty.",
+      "medicines": [
+        "Aspirin may be advised by emergency services if not allergic",
+        "Clot-busters, blood thinners and angioplasty in hospital"
+      ],
+      "self_care": [
+        "Call 108/112 immediately",
+        "Sit down and rest; do not walk or drive yourself",
+        "Loosen tight clothing"
+      ],
+      "see_doctor": "Call 108/112 for chest pain or pressure lasting more than a few minutes, especially with sweating, breathlessness or pain spreading to the arm or jaw."
+    },
+    "Varicose veins": {
+      "aka": [
+        "varicose"
+      ],
+      "causes": "Weak valves in leg veins let blood pool, making veins swollen and twisted. Linked to long standing, pregnancy, obesity and family history.",
+      "treatment": "Compression stockings and leg elevation; injections, laser or surgery for troublesome veins.",
+      "medicines": [
+        "Usually no medicines; compression stockings are the main treatment"
+      ],
+      "self_care": [
+        "Avoid standing still for long",
+        "Raise legs when resting",
+        "Walk daily",
+        "Keep a healthy weight"
+      ],
+      "see_doctor": "If there is a painful, hot, swollen leg (possible clot), bleeding vein or skin ulcer."
+    },
+    "Hypothyroidism": {
+      "aka": [
+        "underactive thyroid",
+        "low thyroid",
+        "थायराइड",
+        "ਥਾਇਰਾਇਡ"
+      ],
+      "causes": "The thyroid gland makes too little hormone, most often due to autoimmune disease (Hashimoto's) or iodine deficiency.",
+      "treatment": "Daily thyroid hormone tablet, with the dose adjusted using TSH blood tests.",
+      "medicines": [
+        "Levothyroxine (prescribed; take on an empty stomach)"
+      ],
+      "self_care": [
+        "Take the tablet at the same time daily",
+        "Use iodised salt",
+        "Repeat TSH tests as advised"
+      ],
+      "see_doctor": "See an endocrinologist or physician for blood tests if you have tiredness, weight gain, cold intolerance and dry skin."
+    },
+    "Hyperthyroidism": {
+      "aka": [
+        "overactive thyroid",
+        "Graves disease",
+        "high thyroid"
+      ],
+      "causes": "The thyroid gland makes too much hormone, often due to Graves' disease or thyroid nodules.",
+      "treatment": "Anti-thyroid medicines, radioactive iodine, or surgery; beta-blockers control fast heartbeat.",
+      "medicines": [
+        "Anti-thyroid drugs such as carbimazole (prescribed)",
+        "Beta-blockers such as propranolol for symptoms (prescribed)"
+      ],
+      "self_care": [
+        "Take medicines regularly",
+        "Get regular blood tests",
+        "Avoid excess caffeine"
+      ],
+      "see_doctor": "Urgent care for very fast heartbeat, high fever, confusion or chest pain."
+    },
+    "Hypoglycemia": {
+      "aka": [
+        "low blood sugar",
+        "low sugar",
+        "शुगर कम"
+      ],
+      "causes": "Blood sugar drops too low, usually in people with diabetes from too much insulin or certain tablets, missed meals or extra exercise.",
+      "treatment": "Immediately take 15 g of fast sugar (glucose, juice, sugar in water) and recheck in 15 minutes. An unconscious person needs emergency care.",
+      "medicines": [
+        "Glucose tablets or gel",
+        "Glucagon injection by trained carers (prescribed)",
+        "Diabetes medicine review by a doctor"
+      ],
+      "self_care": [
+        "Carry glucose or sweets",
+        "Do not skip meals when on diabetes medicine",
+        "Check sugar before driving"
+      ],
+      "see_doctor": "Call 108/112 if the person is unconscious, having a fit, or cannot swallow. Never give food or drink to an unconscious person."
+    },
+    "Osteoarthritis": {
+      "aka": [
+        "knee arthritis",
+        "ghutno ka dard",
+        "घुटनों का दर्द",
+        "ਗੋਡਿਆਂ ਦਾ ਦਰਦ"
+      ],
+      "causes": "Gradual wear of joint cartilage with age, excess weight, past injury or overuse, most often in knees and hips.",
+      "treatment": "Exercise, weight loss and physiotherapy are most effective; painkillers for flare-ups; joint replacement for severe cases.",
+      "medicines": [
+        "Paracetamol",
+        "Topical or short-course oral NSAIDs (doctor advice)",
+        "Joint injections in selected cases"
+      ],
+      "self_care": [
+        "Strengthen thigh muscles with exercises",
+        "Lose weight if overweight",
+        "Use a walking stick if needed",
+        "Warm compresses"
+      ],
+      "see_doctor": "If a joint is red, hot and very swollen, or pain stops you from walking."
+    },
+    "Arthritis": {
+      "aka": [
+        "rheumatoid arthritis",
+        "inflammatory arthritis",
+        "गठिया",
+        "ਗਠੀਆ"
+      ],
+      "causes": "Inflammation of joints, which can be autoimmune (rheumatoid), due to crystals (gout) or infection.",
+      "treatment": "Depends on type; inflammatory arthritis needs early disease-modifying medicines from a specialist to prevent joint damage.",
+      "medicines": [
+        "NSAIDs for pain (doctor advice)",
+        "Disease-modifying drugs such as methotrexate (prescribed)",
+        "Short courses of steroids"
+      ],
+      "self_care": [
+        "Gentle regular exercise",
+        "Rest painful joints during flares",
+        "Hot or cold packs"
+      ],
+      "see_doctor": "See a doctor for joint swelling with morning stiffness over 30 minutes, or a single hot swollen joint with fever."
+    },
+    "Paroxysmal Positional Vertigo (BPPV)": {
+      "aka": [
+        "vertigo",
+        "BPPV"
+      ],
+      "causes": "Tiny calcium crystals move into the wrong canal of the inner ear, causing brief spinning when the head moves.",
+      "treatment": "Simple head-repositioning manoeuvres (e.g. the Epley manoeuvre) done by a doctor or physiotherapist often cure it.",
+      "medicines": [
+        "Short-term anti-vertigo medicines for severe nausea (prescribed)",
+        "Repositioning manoeuvres are the main treatment"
+      ],
+      "self_care": [
+        "Get up slowly from bed",
+        "Sit down when dizzy to avoid falls",
+        "Sleep with head slightly raised"
+      ],
+      "see_doctor": "Emergency if vertigo comes with weakness, double vision, slurred speech, severe headache or trouble walking."
+    },
+    "Acne": {
+      "aka": [
+        "pimples",
+        "acne vulgaris",
+        "मुंहासे",
+        "ਮੁਹਾਸੇ"
+      ],
+      "causes": "Blocked hair follicles with oil and skin cells, inflamed by bacteria; influenced by hormones, genetics and some cosmetics.",
+      "treatment": "Topical treatments for mild acne; oral antibiotics or other medicines for moderate-severe or scarring acne.",
+      "medicines": [
+        "Benzoyl peroxide or adapalene gels",
+        "Topical or oral antibiotics (prescribed)",
+        "Isotretinoin for severe acne (specialist only)"
+      ],
+      "self_care": [
+        "Wash face twice daily with a mild cleanser",
+        "Do not squeeze pimples",
+        "Use oil-free (non-comedogenic) products"
+      ],
+      "see_doctor": "If acne is painful, leaves scars or affects confidence."
+    },
+    "Urinary tract infection": {
+      "aka": [
+        "UTI",
+        "urine infection",
+        "पेशाब में जलन",
+        "ਪਿਸ਼ਾਬ ਵਿੱਚ ਜਲਣ"
+      ],
+      "causes": "Bacteria, usually E. coli, enter the urinary tract. More common in women, pregnancy, diabetes and with low water intake.",
+      "treatment": "A short course of antibiotics after a urine test; kidney infection needs urgent treatment.",
+      "medicines": [
+        "Antibiotics such as nitrofurantoin (prescribed, based on urine test)",
+        "Paracetamol for pain"
+      ],
+      "self_care": [
+        "Drink plenty of water",
+        "Do not hold urine for long",
+        "Maintain hygiene"
+      ],
+      "see_doctor": "Urgent care for fever with back or side pain, vomiting, blood in urine, or UTI in pregnancy or in men."
+    },
+    "Psoriasis": {
+      "aka": [
+        "सोरायसिस"
+      ],
+      "causes": "A long-term immune condition that speeds up skin cell growth, causing thick, scaly patches. Triggered by stress, infection, cold weather and some medicines. Not contagious.",
+      "treatment": "Creams for mild disease; light therapy or tablets/injections for extensive disease, managed by a dermatologist.",
+      "medicines": [
+        "Moisturisers and topical steroids",
+        "Vitamin D analogue creams (e.g. calcipotriol)",
+        "Methotrexate or biologics for severe disease (specialist)"
+      ],
+      "self_care": [
+        "Moisturise daily",
+        "Avoid scratching",
+        "Limit alcohol and stop smoking",
+        "Manage stress"
+      ],
+      "see_doctor": "If patches are widespread, painful, or joints are swollen."
+    },
+    "Impetigo": {
+      "aka": [
+        "school sores",
+        "skin infection crust"
+      ],
+      "causes": "A contagious bacterial skin infection (Staphylococcus or Streptococcus), common in children, causing sores with honey-coloured crusts.",
+      "treatment": "Antibiotic cream for small areas; antibiotic tablets for widespread infection.",
+      "medicines": [
+        "Topical antibiotics such as mupirocin or fusidic acid (prescribed)",
+        "Oral antibiotics for widespread infection (prescribed)"
+      ],
+      "self_care": [
+        "Gently wash crusts with soap and water",
+        "Keep nails short",
+        "Use a separate towel",
+        "Keep children home until treated for 24-48 hours"
+      ],
+      "see_doctor": "If sores spread quickly, there is fever, or it does not improve in a few days."
+    }
+  }
+}

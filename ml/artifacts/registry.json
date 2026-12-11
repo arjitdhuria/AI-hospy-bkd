@@ -1,0 +1,11 @@
+{
+  "active": "v1",
+  "versions": [
+    {
+      "version": "v1",
+      "trained_at": "2026-10-09T06:42:06+00:00",
+      "algorithm": "bernoulli_naive_bayes",
+      "partial_accuracy": 0.9763
+    }
+  ]
+}
